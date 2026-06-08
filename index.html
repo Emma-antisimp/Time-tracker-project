@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Tracker Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <div class="profile-card">
+      <div class="profile-card__user">
+          <img src="images/image-jeremy.png" alt="Jeremy Robson" class="profile-card__avatar" />
+        <div class="profile-card__info">
+          <p class="profile-card__label">Report for</p>
+          <h1 class="profile-card__name">Jeremy Robson</h1>
+        </div>
+      </div>
+
+      <div class="profile-card__filters">
+          <button class="filter-btn" data-period="daily">Daily</button>
+          <button class="filter-btn active" data-period="weekly">Weekly</button>
+          <button class="filter-btn" data-period="monthly">Monthly</button>
+      </div>
+    </div>
+
+    <div class="activity-card" data-activity="work">
+      <div class="activity-card__bg activity-card__bg--work"></div>
+      <div class="activity-card__body">
+        <div class="activity-card__header">
+          <h2 class="activity-card__title">Work</h2>
+          <button class="activity-card__options">&#8943;</button>
+        </div>
+        <div class="activity-card__times">
+          <p class="activity-card__current">0hrs</p>
+          <p class="activity-card__previous">Last Week - 0hrs</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="activity-card" data-activity="play">
+  <div class="activity-card__bg activity-card__bg--play"></div>
+  <div class="activity-card__body">
+    <div class="activity-card__header">
+      <h2 class="activity-card__title">Play</h2>
+      <button class="activity-card__options">&#8943;</button>
+    </div>
+    <div class="activity-card__times">
+      <p class="activity-card__current">0hrs</p>
+      <p class="activity-card__previous">Last Week - 0hrs</p>
+    </div>
+  </div>
+</div>
+
+<div class="activity-card" data-activity="study">
+  <div class="activity-card__bg activity-card__bg--study"></div>
+  <div class="activity-card__body">
+    <div class="activity-card__header">
+      <h2 class="activity-card__title">Study</h2>
+      <button class="activity-card__options">&#8943;</button>
+    </div>
+    <div class="activity-card__times">
+      <p class="activity-card__current">0hrs</p>
+      <p class="activity-card__previous">Last Week - 0hrs</p>
+    </div>
+  </div>
+</div>
+
+<div class="activity-card" data-activity="exercise">
+  <div class="activity-card__bg activity-card__bg--exercise"></div>
+  <div class="activity-card__body">
+    <div class="activity-card__header">
+      <h2 class="activity-card__title">Exercise</h2>
+      <button class="activity-card__options">&#8943;</button>
+    </div>
+    <div class="activity-card__times">
+      <p class="activity-card__current">0hrs</p>
+      <p class="activity-card__previous">Last Week - 0hrs</p>
+    </div>
+  </div>
+</div>
+
+<div class="activity-card" data-activity="social">
+  <div class="activity-card__bg activity-card__bg--social"></div>
+  <div class="activity-card__body">
+    <div class="activity-card__header">
+      <h2 class="activity-card__title">Social</h2>
+      <button class="activity-card__options">&#8943;</button>
+    </div>
+    <div class="activity-card__times">
+      <p class="activity-card__current">0hrs</p>
+      <p class="activity-card__previous">Last Week - 0hrs</p>
+    </div>
+  </div>
+</div>
+
+<div class="activity-card" data-activity="self-care">
+  <div class="activity-card__bg activity-card__bg--self-care"></div>
+  <div class="activity-card__body">
+    <div class="activity-card__header">
+      <h2 class="activity-card__title">Self Care</h2>
+      <button class="activity-card__options">&#8943;</button>
+    </div>
+    <div class="activity-card__times">
+      <p class="activity-card__current">0hrs</p>
+      <p class="activity-card__previous">Last Week - 0hrs</p>
+    </div>
+  </div>
+</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

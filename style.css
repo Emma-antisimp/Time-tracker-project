@@ -1,0 +1,236 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --blue: hsl(246, 80%, 60%);
+  --work: hsl(15, 100%, 70%);
+  --play: hsl(195, 74%, 62%);
+  --study: hsl(348, 100%, 68%);
+  --exercise: hsl(145, 58%, 55%);
+  --social: hsl(264, 64%, 52%);
+  --self-care: hsl(43, 84%, 65%);
+
+  --dark-blue: hsl(235, 46%, 20%);
+  --navy: hsl(226, 43%, 10%);
+  --slate: hsl(235, 45%, 61%);
+  --pale: hsl(236, 100%, 87%);
+  --white: hsl(0, 0%, 100%);
+}
+
+body {
+  background-color: var(--navy);
+  font-family: 'Rubik', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* DASHBOARD GRID: */
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* PROFILE CARD: */
+.profile-card {
+  grid-row: 1 / 3;
+  background-color: var(--dark-blue);
+  border-radius: 1rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-card__user {
+  background-color: var(--blue);
+  border-radius: 1rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  flex: 1;
+}
+
+.profile-card__avatar {
+  width: 75px;
+  border: 3px solid var(--white);
+  border-radius: 50%;
+}
+
+.profile-card__label {
+  color: var(--pale);
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-card__name {
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.profile-card__filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.5rem 2rem;
+}
+
+.filter-btn {
+  background: none;
+  border: none;
+  color: var(--slate);
+  font-size: 1rem;
+  font-family: 'Rubik', sans-serif;
+  text-align: left;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  transition: color 0.2s;
+}
+
+.filter-btn:hover {
+  color: var(--white);
+}
+
+.filter-btn.active {
+  color: var(--white);
+}
+
+/* ACTIVITY CARDS: */
+.activity-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.activity-card__bg {
+  height: 50px;
+  border-radius: 1rem 1rem 0 0;
+  background-repeat: no-repeat;
+  background-position: right 1rem -10px;
+}
+
+.activity-card__bg--work {
+  background-color: var(--work);
+  background-image: url('images/icon-work.svg');
+}
+
+.activity-card__bg--play {
+  background-color: var(--play);
+  background-image: url('images/icon-play.svg');
+}
+
+.activity-card__bg--study {
+  background-color: var(--study);
+  background-image: url('images/icon-study.svg');
+}
+
+.activity-card__bg--exercise {
+  background-color: var(--exercise);
+  background-image: url('images/icon-exercise.svg');
+}
+
+.activity-card__bg--social {
+  background-color: var(--social);
+  background-image: url('images/icon-social.svg');
+}
+
+.activity-card__bg--self-care {
+  background-color: var(--self-care);
+  background-image: url('images/icon-self-care.svg');
+}
+
+.activity-card__body {
+  background-color: var(--dark-blue);
+  border-radius: 1rem;
+  padding: 1.75rem;
+  position: relative;
+  margin-top: -1rem;
+  transition: background-color 0.2s;
+}
+
+.activity-card:hover .activity-card__body {
+  background-color: hsl(235, 46%, 30%);
+}
+
+.activity-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.activity-card__title {
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.activity-card__options {
+  background: none;
+  border: none;
+  color: var(--slate);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.activity-card__options:hover {
+  color: var(--white);
+}
+
+.activity-card__current {
+  color: var(--white);
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+.activity-card__previous {
+  color: var(--pale);
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVE: */
+@media (max-width: 850px) {
+  .dashboard {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-card {
+    grid-row: auto;
+    grid-column: 1 / 3;
+  }
+
+  .profile-card__user {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .profile-card__filters {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card {
+    grid-column: auto;
+  }
+}
